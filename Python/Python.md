@@ -1,0 +1,1 @@
+# Welcome to my Python portfolio. I mostly create games using python sometimes Discord bots.
